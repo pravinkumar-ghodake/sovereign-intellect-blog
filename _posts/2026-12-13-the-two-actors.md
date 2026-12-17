@@ -182,9 +182,3 @@ The frame opens the thesis. The frame is not the whole of the philosophy — the
   <div style="border-top: 1px solid rgba(128,128,128,0.15); margin-bottom: 0.45rem;"></div>
 
 </div>
-
-<div align="justify" markdown="1" style="margin-top: 2rem;">
-
-<a href="{{ '/the-second-quote.html' | relative_url }}">The Second Quote →</a>
-
-</div>
