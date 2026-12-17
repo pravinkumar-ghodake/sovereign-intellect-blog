@@ -194,9 +194,3 @@ The two quotes together constitute the frame. The first names the structure — 
   <div style="border-top: 1px solid rgba(128,128,128,0.15); margin-bottom: 0.45rem;"></div>
 
 </div>
-
-<div align="justify" markdown="1" style="margin-top: 2rem;">
-
-<a href="{{ '/the-two-actors.html' | relative_url }}">← The Two Actors</a>
-
-</div>
