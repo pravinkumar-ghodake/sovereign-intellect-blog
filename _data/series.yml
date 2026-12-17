@@ -41,3 +41,25 @@
       subtitle: "The declaration as a public record"
       file: 2026-12-06-page-751.md
       url: /page-751.html
+
+  - slug: the-philosophy
+  title: "Trilogy III — The Philosophy"
+  description: "Three essays on the frame that governs the thesis — the two Suo quotes and what they establish."
+  parts:
+    - number: 1
+      title: "The Two Actors"
+      subtitle: "How a single page framed 828 pages of research"
+      file: 2026-12-13-the-two-actors.md
+      url: /the-two-actors.html
+
+    - number: 2
+      title: "The Second Quote"
+      subtitle: "Nonlinearity as a condition, not just a property"
+      file: 2026-12-20-the-second-quote.md
+      url: /the-second-quote.html
+
+    - number: 3
+      title: "The Frame"
+      subtitle: "What a frame makes possible, and what it asks of the reader"
+      file: 2026-12-27-the-frame.md
+      url: /the-frame.html
